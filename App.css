@@ -1,0 +1,111 @@
+body {
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg, #5168e9, #c341eb);
+  color:white; 
+  display:flex;
+  justify-content:center; 
+  align-items:center;     
+  min-height:100vh;
+}
+
+.app {
+  width: 90%;
+  max-width: 360px;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color:white;
+  margin-bottom:20px;
+}
+
+h4 {
+  margin-bottom:15px;
+}
+.message {
+  color:white;
+  font-weight:bold;
+  margin-bottom:15px;
+  text-align:center;
+}
+
+.task-input {
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  outline:none;
+  font-size:16px;
+  background:rgba(255, 255, 255, 0.2); 
+  color: white;
+}
+
+.task-input::placeholder {
+  color:rgba(255, 255, 255, 0.7); 
+}
+
+.task-input:focus {
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+  border: 1px solid white;
+}
+
+button {
+  margin-top:10px;
+  padding:10px 20px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+  background:linear-gradient(135deg,#9469f6,#6470f6);
+  color:white;
+  font-weight:bold;
+  transition:0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.task-list {
+  margin-top:20px;
+  max-height:400px;
+  overflow-y:auto; 
+}
+
+.task-box {
+  background:rgba(255, 255, 255, 0.2);
+  margin-bottom:12px;
+  padding: 12px;
+  border-radius:10px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:white; 
+  transition:0.2s;
+}
+
+.task-box:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+.task-box span {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.completed {
+  text-decoration:line-through; 
+  opacity:0.6;
+  transition:0.2s;
+}
+
+.task-box button {
+  background:none;
+  border:none;
+  cursor:pointer;
+  font-size:18px;
+  color:white;
+}
